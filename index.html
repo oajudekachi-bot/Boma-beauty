@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Boma_Beauty</title>
+    <title>Boma_Beauty | Home</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,9 +22,8 @@
     <!-- Navbar -->
     <header class="site-header">
       <nav class="navbar" aria-label="Main navigation">
-        <a href="#home" class="logo">Boma<span>_Beauty</span></a>
+        <a href="index.html" class="logo">Boma<span>_Beauty</span></a>
 
-        <!-- Hamburger Button (smaller screens) -->
         <button
           class="menu-toggle"
           type="button"
@@ -37,13 +36,12 @@
           <span class="bar"></span>
         </button>
 
-        <!-- Collapsible Nav Content -->
         <div class="nav-content" id="navContent">
           <ul class="nav-links">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#shop">Shop</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
           </ul>
 
           <div class="nav-actions">
@@ -58,7 +56,7 @@
               </button>
             </form>
 
-            <a href="#cart" class="cart" aria-label="Shopping Cart">
+            <a href="cart.html" class="cart" aria-label="Shopping Cart">
               <i class="fa-solid fa-bag-shopping"></i>
               <span class="cart-count">0</span>
             </a>
@@ -80,8 +78,8 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#shop" class="btn btn-primary">Shop Collection</a>
-            <a href="#about" class="btn btn-secondary">Our Story</a>
+            <a href="shop.html" class="btn btn-primary">Shop Collection</a>
+            <a href="about.html" class="btn btn-secondary">Our Story</a>
           </div>
 
           <ul class="hero-highlights">
@@ -103,89 +101,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-      <div class="about-container">
-        <div class="about-intro">
-          <span class="section-badge">Our Story</span>
-          <h2>Your Skin Deserves Gentle, Honest Care</h2>
-          <p>
-            At <strong>Boma_Beauty</strong>, we believe healthy, glowing skin
-            never needs harsh shortcuts. Born in Nigeria, our formulas celebrate
-            pure local botanicals—from unrefined Kwara shea butter to hibiscus
-            petals and baobab oil—so you can feel confident in your natural
-            skin every single day.
-          </p>
-        </div>
-
-        <div class="about-pillars">
-          <article class="pillar-card">
-            <span class="pillar-icon"><i class="fa-solid fa-seedling"></i></span>
-            <h3>Sourced in Nigeria</h3>
-            <p>
-              We partner with local women-led cooperatives for fresh, raw shea,
-              black soap, and cold-pressed botanical oils.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-icon"><i class="fa-solid fa-heart"></i></span>
-            <h3>Kind to Your Barrier</h3>
-            <p>
-              Zero hydroquinone, zero harsh steroids—only gentle, nourishing
-              actives that respect and strengthen your skin.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-icon"><i class="fa-solid fa-sun"></i></span>
-            <h3>Made for Melanin</h3>
-            <p>
-              Crafted specifically for rich skin tones and humid tropical
-              weather, leaving a natural glow without heaviness.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Shop Section -->
-    <section class="shop" id="shop">
-      <div class="shop-container">
-        <div class="shop-header">
-          <span class="section-badge">Curated Collection</span>
-          <h2>Nigerian Botanical Skincare</h2>
-          <p>
-            Small-batch formulas crafted with unrefined shea butter, African
-            black soap, hibiscus, and baobab oil—made for radiant, healthy skin.
-          </p>
-        </div>
-
-        <div class="shop-controls" role="tablist" aria-label="Product categories">
-          <button class="filter-btn active" type="button" data-category="All">
-            All Products
-          </button>
-          <button class="filter-btn" type="button" data-category="Cleansers">
-            Cleansers
-          </button>
-          <button class="filter-btn" type="button" data-category="Serums">
-            Serums
-          </button>
-          <button class="filter-btn" type="button" data-category="Moisturizers">
-            Moisturizers
-          </button>
-          <button class="filter-btn" type="button" data-category="Body Care">
-            Body Care
-          </button>
-          <button class="filter-btn" type="button" data-category="Sunscreens">
-            Sunscreens
-          </button>
-        </div>
-
-        <div class="shop-grid" id="shopGrid"></div>
       </div>
     </section>
 
@@ -247,127 +162,26 @@
       </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials" id="testimonials">
-      <div class="testimonials-container">
-        <div class="testimonials-header">
-          <span class="section-badge badge-dark">Real Glow Stories</span>
-          <h2>Loved Across Nigeria</h2>
-          <p>
-            Join thousands of women and men enjoying calmer, brighter, and
-            deeply hydrated skin with Boma_Beauty.
-          </p>
-          <div class="rating-summary">
-            <span class="stars" aria-label="5 out of 5 stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </span>
-            <span>4.9 / 5 Average Rating • 1,200+ Verified Reviews</span>
-          </div>
-        </div>
-
-        <div class="testimonials-grid">
-          <article class="testimonial-card">
-            <div class="testimonial-top">
-              <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <i class="fa-solid fa-quote-right quote-icon"></i>
-            </div>
-            <p class="testimonial-quote">
-              “The Zobo &amp; Vitamin C Glow Serum cleared my post-acne dark
-              marks in four weeks without irritating my sensitive skin. My
-              friends keep asking what I use!”
-            </p>
-            <div class="testimonial-author">
-              <span class="author-avatar">AO</span>
-              <div>
-                <strong>Adaeze Okafor</strong>
-                <span>Lagos • Verified Buyer</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-top">
-              <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <i class="fa-solid fa-quote-right quote-icon"></i>
-            </div>
-            <p class="testimonial-quote">
-              “Ori Whipped Shea Moisturizer feels so light even in Abuja heat.
-              My skin stays soft from morning until night, and the natural scent
-              is calming and clean.”
-            </p>
-            <div class="testimonial-author">
-              <span class="author-avatar">ZB</span>
-              <div>
-                <strong>Zainab Bello</strong>
-                <span>Abuja • Verified Buyer</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="testimonial-card">
-            <div class="testimonial-top">
-              <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <i class="fa-solid fa-quote-right quote-icon"></i>
-            </div>
-            <p class="testimonial-quote">
-              “Ose Dudu Black Soap Cleanser is the first black soap that leaves
-              my face fresh instead of tight. Paired with the Sun Veil SPF 50,
-              there is zero white cast.”
-            </p>
-            <div class="testimonial-author">
-              <span class="author-avatar">TE</span>
-              <div>
-                <strong>Timi Ekpo</strong>
-                <span>Port Harcourt • Verified Buyer</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- Footer -->
     <footer class="site-footer">
       <div class="footer-container">
         <div class="footer-brand">
-          <a href="#home" class="logo">Boma<span>_Beauty</span></a>
+          <a href="index.html" class="logo">Boma<span>_Beauty</span></a>
           <p>
             Clean, small-batch Nigerian skincare formulated with raw shea
             butter, hibiscus, and baobab oil for radiant, healthy skin.
           </p>
           <div class="footer-socials" aria-label="Social media">
-            <a href="#home" aria-label="Instagram"
+            <a href="index.html" aria-label="Instagram"
               ><i class="fa-brands fa-instagram"></i
             ></a>
-            <a href="#home" aria-label="TikTok"
+            <a href="index.html" aria-label="TikTok"
               ><i class="fa-brands fa-tiktok"></i
             ></a>
-            <a href="#home" aria-label="WhatsApp"
+            <a href="https://wa.me/2347068935590?text=Hello%20Boma_Beauty%2C%20I%20would%20like%20to%20inquire%20about%20your%20skincare%20products." target="_blank" rel="noopener" aria-label="WhatsApp"
               ><i class="fa-brands fa-whatsapp"></i
             ></a>
-            <a href="#home" aria-label="Facebook"
+            <a href="index.html" aria-label="Facebook"
               ><i class="fa-brands fa-facebook-f"></i
             ></a>
           </div>
@@ -376,11 +190,11 @@
         <div class="footer-col">
           <h3>Quick Links</h3>
           <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#shop">Shop Skincare</a></li>
-            <li><a href="#product">Lagos Glow Trio</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="shop.html">Shop Skincare</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="cart.html">View Cart</a></li>
           </ul>
         </div>
 
@@ -424,270 +238,24 @@
         <div class="footer-bottom-inner">
           <p>&copy; 2026 Boma_Beauty. Crafted with love in Nigeria.</p>
           <div class="footer-legal">
-            <a href="#home">Privacy Policy</a>
-            <a href="#home">Shipping &amp; Returns</a>
+            <a href="about.html">Privacy Policy</a>
+            <a href="shop.html">Shipping &amp; Returns</a>
           </div>
         </div>
       </div>
     </footer>
 
-    <script>
-      const menuToggle = document.querySelector(".menu-toggle");
-      const navContent = document.querySelector(".nav-content");
-      const navLinks = document.querySelectorAll(".nav-links a");
+    <a
+      href="https://wa.me/2347068935590?text=Hello%20Boma_Beauty%2C%20I%20would%20like%20to%20chat%20about%20your%20skincare%20products."
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>Chat with Us</span>
+    </a>
 
-      menuToggle.addEventListener("click", () => {
-        const isOpen = navContent.classList.toggle("open");
-        menuToggle.classList.toggle("active");
-        menuToggle.setAttribute("aria-expanded", isOpen);
-      });
-
-      navLinks.forEach((link) => {
-        link.addEventListener("click", () => {
-          navContent.classList.remove("open");
-          menuToggle.classList.remove("active");
-          menuToggle.setAttribute("aria-expanded", "false");
-        });
-      });
-
-      const products = [
-        {
-          name: "Ose Dudu Black Soap Cleanser",
-          category: "Cleansers",
-          origin: "Ibadan Botanicals",
-          description:
-            "Traditional African black soap infused with wild honey, aloe vera, and camwood for clear, balanced skin.",
-          price: 12500,
-          image:
-            "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Pawpaw & Oat Gentle Gel Wash",
-          category: "Cleansers",
-          origin: "Lagos Enzyme Blend",
-          description:
-            "Soft papaya enzyme and colloidal oat cleanser that melts away excess oil while keeping skin calm.",
-          price: 14000,
-          image:
-            "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Aloe & Neem Purifying Wash",
-          category: "Cleansers",
-          origin: "Ogun Leaf Extract",
-          description:
-            "Refreshing daily gel wash with Nigerian neem leaf and fresh aloe to unclog pores and soothe blemishes.",
-          price: 11500,
-          image:
-            "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Zobo & Vitamin C Glow Serum",
-          category: "Serums",
-          origin: "Lagos Lab Blend",
-          description:
-            "Brightening hibiscus flower and stabilized vitamin C serum to fade dark spots and boost natural radiance.",
-          price: 24000,
-          image:
-            "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Niacinamide & Licorice Serum",
-          category: "Serums",
-          origin: "Tone-Evening Actives",
-          description:
-            "Silky 5% niacinamide and licorice root serum formulated to refine texture and calm hyperpigmentation.",
-          price: 22500,
-          image:
-            "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Rosehip & Baobab Barrier Drops",
-          category: "Serums",
-          origin: "Cold-Pressed Actives",
-          description:
-            "Nutrient-rich facial oil serum with baobab and rosehip seed to restore bounce and overnight glow.",
-          price: 25000,
-          image:
-            "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Ori Whipped Shea Moisturizer",
-          category: "Moisturizers",
-          origin: "Kwara Unrefined Shea",
-          description:
-            "Pure unrefined Nigerian shea butter whipped with baobab oil for rich, non-greasy daily hydration.",
-          price: 16500,
-          image:
-            "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Turmeric & Honey Night Cream",
-          category: "Moisturizers",
-          origin: "Jos Highland Roots",
-          description:
-            "Restorative evening cream with Nigerian turmeric root and raw honey to calm and even skin tone.",
-          price: 18000,
-          image:
-            "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Coconut & Marula Dewy Cream",
-          category: "Moisturizers",
-          origin: "Lightweight Hydration",
-          description:
-            "Breathable gel-cream moisturizer with virgin coconut water and marula oil for humid days.",
-          price: 17500,
-          image:
-            "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Moringa & Baobab Body Elixir",
-          category: "Body Care",
-          origin: "Cold-Pressed Oils",
-          description:
-            "Fast-absorbing moringa seed and baobab body oil that locks in moisture with a warm, silky finish.",
-          price: 19500,
-          image:
-            "https://images.unsplash.com/photo-1600428853876-fb5a850b444f?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Raw Shea & Cocoa Body Butter",
-          category: "Body Care",
-          origin: "Ondo Cocoa & Shea",
-          description:
-            "Velvety whipped body butter blending Ondo cocoa butter and raw shea for deeply nourished skin.",
-          price: 15500,
-          image:
-            "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80",
-        },
-        {
-          name: "Lagos Sun Veil SPF 50",
-          category: "Sunscreens",
-          origin: "Melanin-Safe Formula",
-          description:
-            "Zero-white-cast, lightweight broad-spectrum sunscreen designed for humid Nigerian weather.",
-          price: 21000,
-          image:
-            "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
-        },
-      ];
-
-      const shopGrid = document.getElementById("shopGrid");
-      const filterButtons = document.querySelectorAll(".filter-btn");
-      const searchForm = document.querySelector(".search-bar");
-      const searchInput = document.querySelector(".search-bar input");
-      const cartCountEl = document.querySelector(".cart-count");
-
-      let activeCategory = "All";
-      let cartCount = 0;
-
-      function formatNaira(amount) {
-        return `₦${amount.toLocaleString("en-NG")}`;
-      }
-
-      function renderProducts() {
-        const query = searchInput.value.trim().toLowerCase();
-        const filtered = products.filter((item) => {
-          const matchesCategory =
-            activeCategory === "All" || item.category === activeCategory;
-          const matchesSearch =
-            !query ||
-            item.name.toLowerCase().includes(query) ||
-            item.category.toLowerCase().includes(query) ||
-            item.description.toLowerCase().includes(query);
-          return matchesCategory && matchesSearch;
-        });
-
-        if (filtered.length === 0) {
-          shopGrid.innerHTML =
-            '<p class="shop-empty">No skincare products match your search. Try another keyword or category.</p>';
-          return;
-        }
-
-        shopGrid.innerHTML = filtered
-          .map(
-            (item) => `
-              <article class="product-card">
-                <div class="product-media">
-                  <img src="${item.image}" alt="${item.name}" loading="lazy" />
-                  <span class="price-tag">${formatNaira(item.price)}</span>
-                </div>
-                <div class="product-body">
-                  <div class="product-meta">
-                    <span class="product-category">${item.category}</span>
-                    <span class="product-origin">${item.origin}</span>
-                  </div>
-                  <h3>${item.name}</h3>
-                  <p>${item.description}</p>
-                  <div class="product-footer">
-                    <span class="product-price">${formatNaira(item.price)}</span>
-                    <button class="add-to-cart" type="button">
-                      <i class="fa-solid fa-bag-shopping"></i> Add to Cart
-                    </button>
-                  </div>
-                </div>
-              </article>
-            `,
-          )
-          .join("");
-
-        document.querySelectorAll(".add-to-cart").forEach((btn) => {
-          btn.addEventListener("click", () => {
-            cartCount++;
-            cartCountEl.textContent = cartCount;
-            btn.classList.add("added");
-            btn.innerHTML = '<i class="fa-solid fa-check"></i> Added';
-            setTimeout(() => {
-              btn.classList.remove("added");
-              btn.innerHTML =
-                '<i class="fa-solid fa-bag-shopping"></i> Add to Cart';
-            }, 1200);
-          });
-        });
-      }
-
-      filterButtons.forEach((button) => {
-        button.addEventListener("click", () => {
-          filterButtons.forEach((b) => b.classList.remove("active"));
-          button.classList.add("active");
-          activeCategory = button.dataset.category;
-          renderProducts();
-        });
-      });
-
-      searchInput.addEventListener("input", renderProducts);
-      searchForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        renderProducts();
-        document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
-      });
-
-      const spotlightCta = document.querySelector(".spotlight-cta");
-      if (spotlightCta) {
-        spotlightCta.addEventListener("click", () => {
-          cartCount++;
-          cartCountEl.textContent = cartCount;
-          spotlightCta.innerHTML = '<i class="fa-solid fa-check"></i> Routine Added';
-          setTimeout(() => {
-            spotlightCta.innerHTML =
-              '<i class="fa-solid fa-bag-shopping"></i> Add Full Routine';
-          }, 1400);
-        });
-      }
-
-      const newsletterForm = document.getElementById("newsletterForm");
-      const newsletterNote = document.getElementById("newsletterNote");
-      if (newsletterForm) {
-        newsletterForm.addEventListener("submit", (e) => {
-          e.preventDefault();
-          newsletterNote.textContent =
-            "Welcome to Boma_Beauty! Check your inbox for 10% off.";
-          newsletterForm.reset();
-        });
-      }
-
-      renderProducts();
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
